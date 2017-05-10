@@ -8,8 +8,7 @@ For example, if your local IP address is ```192.168.12.247```, then you have to 
 
 >(TIP : You can use ``` SOMEWHERE > ipconfig ``` OR ``` SOMEWHERE > ifconfig ``` to get your local IP address) 
 
-Later on, when the project will have further progressed, a simple documentation will be accessible on the GitHub wiki
-section.
+Later on, when the project will have further progressed, a simple documentation will be accessible here.
 
 ## How do I install it ?
 
