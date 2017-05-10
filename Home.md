@@ -11,3 +11,5 @@ The wiki will be organised into three section :
 Information from one section may be available into the corresponding Readme, they're accessible into the related branch (except the Database section which doesn't have its own branch).
 
 I hope ODDAPI will become one of your greatest ally to make your project !
+
+> Might include a lot of errors (Yeah, I'm french XD)
