@@ -1,4 +1,4 @@
-Welcome into the ODDAPI wiki!
+Welcome to the ODDAPI wiki!
 
 You should be able to find many information here, helping you to understand the project or simply helping you to install and use it.
 This wiki will grow with the project (well, it should) and information may sometimes be inaccurate or even false due to some major modifications or partial update of this wiki. If you find them, do not hesitate to contact me. Support will always be appreciated !
